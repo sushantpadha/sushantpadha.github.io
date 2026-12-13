@@ -1,7 +1,7 @@
 ---
 layout: folio
 title: Sushant Padha
-sections: [Projects, Experience, Interests]
+sections: [Projects, Pages, Experience, Interests]
 # "|2" keeps the leading spaces of the ASCII art; indent every line by two spaces.
 banner: |2
    _   _ _ _
@@ -136,6 +136,12 @@ intro: >-
 
 [MiningBots](https://github.com/sushantpadha/miningbots-group4-public)
 : A bot for a mining and crafting game [![Grass block](/assets/img/grass-block.svg){: .icon}](https://www.youtube.com/watch?v=cPJUBQd-PNM) with trading (Jump bootcamp). Taught me the magic of agentic loops for improving algorithms, which led to the winning bot.
+
+## Pages
+
+- [crazyspotify](/crazyspotify/): a terminal Spotify client.
+- [Levitas](/xlr8-levitas/): the XLR8 RC car and its gallery.
+- [Mitsein](/mitsein/): a pixel-art room to work in with friends.
 
 ## Experience
 

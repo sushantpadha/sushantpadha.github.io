@@ -19,24 +19,20 @@ kramdown:
 
 # Template settings
 folio:
+  background: life
   favicon: true
   links:
     - label: GitHub
       url: https://github.com/sushantpadha
-      key: G
     - label: LinkedIn
       url: https://linkedin.com/in/sushant-padha/
-      key: L
     - label: Campus email
       url: mailto:sushantpadha@cse.iitb.ac.in
-      key: E
     - label: This repo
       url: https://github.com/sushantpadha/sushantpadha.github.io
-      key: T
     # TODO: add a CV without phone number or date of birth, then uncomment.
     # - label: CV
     #   url: /cv.pdf
-    #   key: C
   badges:
     views: true
     stars: true
