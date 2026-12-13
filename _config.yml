@@ -19,6 +19,7 @@ kramdown:
 
 # Template settings
 folio:
+  favicon: true
   links:
     - label: GitHub
       url: https://github.com/sushantpadha
@@ -45,8 +46,9 @@ folio:
 
 # The Levitas pages and earth.html keep working through their front matter permalinks.
 exclude:
-  - todo.md
   - README.md
+  - CLAUDE.md
+  - scripts
   - Gemfile
   - Gemfile.lock
   - LICENSE
