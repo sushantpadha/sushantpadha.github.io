@@ -11,7 +11,7 @@ banner: |2
   |_| |_|_(_)
 intro: >-
   I'm Sushant Padha, a third-year CSE student at IIT Bombay. This page is a list of things
-  I've built, read, taught and played, roughly sorted.
+  I've built, read, taught and played, roughly sorted. Open Projects for the full list.
 ---
 
 ## Projects
