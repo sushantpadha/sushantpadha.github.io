@@ -9,7 +9,8 @@ repo holds only content.
 - `index.md` is the home page, with the sections Projects, Pages, Experience and Interests.
 - `_config.yml` has the site settings and the footer links that also feed the command palette.
 - `404.md` is the not-found page.
-- `xlr8-levitas/`, `earth.html`, `css/` and `js/` are standalone pages with their own markup. The home page lists them under Pages.
+- `xlr8-levitas/` is a standalone page listed under Pages. `earth.html` publishes at `/birthday`.
+- `css/` and `js/` hold assets for the standalone pages.
 - `/crazyspotify/` and `/mitsein/` are linked from the home page but are not in this repo.
 
 ## Using the home page
@@ -21,9 +22,10 @@ in the [asciifolio README](https://github.com/sushantpadha/asciifolio#keyboard).
 ## Build and deploy
 
 ```bash
-scripts/test.sh          # build into _site/ against ../asciifolio
-scripts/test.sh serve    # serve it locally
-scripts/deploy.sh        # merge the current branch into main and push
+bundle install
+bash scripts/test.sh          # build into _site/ against ../asciifolio
+bash scripts/test.sh serve    # serve it locally
+bash scripts/deploy.sh        # merge the current branch into main and push
 ```
 
 Template changes (layout, CSS, keyboard code) go in the asciifolio repo, not here.
